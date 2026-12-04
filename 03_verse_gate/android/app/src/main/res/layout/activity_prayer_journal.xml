@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg_cream" android:padding="24dp" android:orientation="vertical">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Daily Prayer Note" android:textColor="@color/text_navy" android:textSize="26sp" android:textStyle="bold" />
+    <EditText android:id="@+id/etPrayerText" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="16dp" android:gravity="top" android:hint="Write a prayer for today..." />
+    <Button android:id="@+id/btnSavePrayer" android:layout_width="match_parent" android:layout_height="56dp" android:backgroundTint="@color/text_navy" android:text="Save Prayer" android:textColor="@color/bg_cream" />
+</LinearLayout>

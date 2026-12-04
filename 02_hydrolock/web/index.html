@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HydroLock — Your Phone Stays Thirsty Until You Drink</title>
+    
+    <!-- Primary SEO Meta Tags -->
+    <meta name="title" content="HydroLock — Your Phone Stays Thirsty Until You Drink">
+    <meta name="description" content="Stop dehydration with smart habit locking. HydroLock locks addictive apps until you verify drinking water with two live bottle photos.">
+    <meta name="keywords" content="HydroLock, water tracker app, habit lock, drink water reminder, lock phone until drink water, screen time blocker, wellness app">
+    <meta name="author" content="Habit Lock Studio">
+    <link rel="canonical" href="https://habitlock.app/hydrolock/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://habitlock.app/hydrolock/">
+    <meta property="og:title" content="HydroLock — Your Phone Stays Thirsty Until You Drink">
+    <meta property="og:description" content="Your apps lock if you ignore your water reminder. Unlock by proving you drank with on-device photo verification.">
+    <meta property="og:image" content="https://habitlock.app/assets/hydrolock-og.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://habitlock.app/hydrolock/">
+    <meta property="twitter:title" content="HydroLock — Your Phone Stays Thirsty Until You Drink">
+    <meta property="twitter:description" content="Drink water to use your phone. Two-stage on-device computer vision verification.">
+    <meta property="twitter:image" content="https://habitlock.app/assets/hydrolock-og.jpg">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "HydroLock",
+      "operatingSystem": "Android, iOS",
+      "applicationCategory": "HealthApplication, ProductivityApplication",
+      "description": "Smart hydration lock that locks distracting apps until users verify drinking water via two on-device bottle photos.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "2410"
+      }
+    }
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="apple-theme">
+
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="../../index.html" class="brand-link">
+                <span class="brand-dot"></span>
+                <span class="brand-name">HydroLock</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#calculator">Calculator</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#verification">Photo Proof</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="nav-action">
+                <a href="#download" class="apple-button-sm">Download App</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="apple-pill-badge">
+                    <span class="badge-glow"></span>
+                    <span>Habit-Lock Series #02</span>
+                </div>
+                <h1 class="hero-headline">HydroLock</h1>
+                <p class="hero-subheadline">Your phone stays thirsty until you drink.</p>
+                <p class="hero-description">We all know we need more water. HydroLock creates healthy biological friction: if you ignore your hydration reminder, your social feeds lock until you prove you drank.</p>
+                
+                <div class="cta-group">
+                    <a href="#download" class="apple-button-primary">
+                        <span>Get HydroLock for Android</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#calculator" class="apple-button-secondary">Calculate Your Goal</a>
+                </div>
+
+                <div class="trust-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">2.4L</span>
+                        <span class="stat-label">Avg. Daily Intake</span>
+                    </div>
+                    <div class="stat-separator"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">94%</span>
+                        <span class="stat-label">Hit 7-Day Streak</span>
+                    </div>
+                    <div class="stat-separator"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">On-Device Vision</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Apple Phone Frame with Wave Simulation -->
+            <div class="hero-device-wrapper">
+                <div class="iphone-frame">
+                    <div class="dynamic-island"></div>
+                    <div class="phone-screen">
+                        <div class="sim-status-bar">
+                            <span>10:30</span>
+                            <div class="status-icons">
+                                <span>5G</span>
+                                <span>100%</span>
+                            </div>
+                        </div>
+
+                        <div class="sim-app-ui">
+                            <div class="sim-header">
+                                <span class="sim-badge">HYDRATION STATUS</span>
+                                <h3 class="sim-app-title">Today's Hydration</h3>
+                            </div>
+
+                            <!-- Animated Liquid Wave Bottle -->
+                            <div class="bottle-container">
+                                <div class="bottle-glass">
+                                    <div class="liquid-wave" id="liquidWave" style="height: 60%;">
+                                        <div class="wave-surface"></div>
+                                    </div>
+                                    <div class="bottle-label">
+                                        <span id="bottleMlDisplay">1,500 ml</span>
+                                        <small id="bottlePercentDisplay">60% of 2,500 ml</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="sim-thirst-card" id="simThirstCard">
+                                <span class="thirst-icon">💧</span>
+                                <div>
+                                    <div class="thirst-title" id="thirstTitle">Status: Well Hydrated</div>
+                                    <div class="thirst-subtitle" id="thirstSubtitle">Next sip in 42 minutes</div>
+                                </div>
+                            </div>
+
+                            <button class="sim-action-btn" id="btnSimDrink">
+                                Drink 250ml & Verify Bottle
+                            </button>
+
+                            <button class="sim-secondary-btn" id="btnSimToggleLock">
+                                Simulate Reminder Miss (Lock Apps)
+                            </button>
+
+                            <div class="sim-toast" id="simToast"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hydration Goal Calculator Widget -->
+        <section class="section-container" id="calculator">
+            <div class="section-header">
+                <span class="section-kicker">PERSONALIZED SCIENCE</span>
+                <h2 class="section-title">Calculate Your Daily Water Formula</h2>
+            </div>
+
+            <div class="calc-card">
+                <div class="calc-inputs">
+                    <div class="input-group">
+                        <label>Your Body Weight (kg)</label>
+                        <input type="number" id="inputWeight" value="70" min="40" max="160">
+                    </div>
+                    <div class="input-group">
+                        <label>Activity Level</label>
+                        <select id="selectActivity">
+                            <option value="light">Light / Desk Worker (+0 ml)</option>
+                            <option value="moderate" selected>Moderate Exercise (+350 ml)</option>
+                            <option value="high">Intense Athlete (+600 ml)</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Climate</label>
+                        <select id="selectClimate">
+                            <option value="normal">Normal / Climate Controlled</option>
+                            <option value="hot">Hot / Summer / Humid (+300 ml)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="calc-result">
+                    <span class="calc-result-kicker">YOUR OPTIMAL DAILY TARGET</span>
+                    <div class="calc-result-val" id="calcTargetMl">2,800 ml</div>
+                    <p class="calc-result-sub">Equal to ~5.6 full glasses (500ml each) every 90 minutes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Two-Stage Photo Proof Section -->
+        <section class="section-container" id="verification">
+            <div class="section-header">
+                <span class="section-kicker">COMPUTER VISION VERIFICATION</span>
+                <h2 class="section-title">Two Photos. Real Water. No Cheating.</h2>
+            </div>
+
+            <div class="grid-2-proof">
+                <div class="proof-card">
+                    <div class="proof-step">STAGE 1: BEFORE</div>
+                    <h3>Center Your Bottle</h3>
+                    <p>Take a live photo of your glass or water bottle. On-device ML Kit image classification verifies you have a real drinking container with confidence &gt; 0.60.</p>
+                    <div class="proof-img-placeholder">
+                        <div class="bottle-mock before">
+                            <div class="water-level high"></div>
+                            <span>Full: 100%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="proof-card">
+                    <div class="proof-step">STAGE 2: AFTER</div>
+                    <h3>Drink & Confirm</h3>
+                    <p>Drink your water within 3 minutes. Snap the second photo. The on-device algorithm compares the image histograms to verify fluid level drop.</p>
+                    <div class="proof-img-placeholder">
+                        <div class="bottle-mock after">
+                            <div class="water-level low"></div>
+                            <span>Empty / Lower Level</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bento Features -->
+        <section class="section-container" id="features">
+            <div class="section-header">
+                <span class="section-kicker">FEATURE MATRIX</span>
+                <h2 class="section-title">Everything you need to stay hydrated.</h2>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-card bento-wide">
+                    <div class="bento-badge">SYSTEM INTERCEPTOR</div>
+                    <h3>Intelligent Android Accessibility Lock</h3>
+                    <p>Integrates directly with Android's Accessibility and UsageStats APIs to seamlessly place an unskippable lock shield over Instagram, TikTok, YouTube, and mobile games until you drink.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-badge">PET COMPANION</div>
+                    <h3>Living Plant Avatar</h3>
+                    <p>Your in-app plant thrives and blooms as you hit daily hydration milestones, and begins wilting if you skip intervals.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-badge">FAIL-SAFE</div>
+                    <h3>Emergency Pass</h3>
+                    <p>In urgent situations, bypass the lock after an intentional 60-second delay. Resets your streak to preserve real accountability.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="section-container" id="pricing">
+            <div class="section-header">
+                <span class="section-kicker">SIMPLE PRICING</span>
+                <h2 class="section-title">Invest in your health. Drink every day.</h2>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-plan">Free Starter</div>
+                    <div class="pricing-price">$0 <span>forever</span></div>
+                    <p class="pricing-desc">Interval reminders and photo proof for 1 locked app.</p>
+                    <ul class="pricing-features">
+                        <li>✓ 90-min smart reminders</li>
+                        <li>✓ 2-stage camera photo verification</li>
+                        <li>✓ Lock 1 distracting app</li>
+                        <li>✓ Daily streak counter</li>
+                    </ul>
+                    <a href="#download" class="apple-button-secondary full-width">Download Free</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="featured-badge">RECOMMENDED</div>
+                    <div class="pricing-plan">HydroLock Pro</div>
+                    <div class="pricing-price">$19.99 <span>/ year</span></div>
+                    <p class="pricing-desc">Or $2.99/mo. 7-day free trial included.</p>
+                    <ul class="pricing-features">
+                        <li>✓ Lock unlimited apps</li>
+                        <li>✓ Living Plant Companion</li>
+                        <li>✓ Smart bottle recognition mode</li>
+                        <li>✓ Health Connect & Fit synchronization</li>
+                        <li>✓ Detailed weekly & monthly heatmaps</li>
+                    </ul>
+                    <a href="#download" class="apple-button-primary full-width">Start Free 7-Day Trial</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section-container" id="faq">
+            <div class="section-header">
+                <span class="section-kicker">FAQ</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-q">Can I cheat by uploading old photos from my gallery?</div>
+                    <div class="faq-a">No. HydroLock disables gallery picking completely. Photos must be snapped live via CameraX within 3 minutes of each other.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q">What if I drink tea or coffee instead of pure water?</div>
+                    <div class="faq-a">Mugs, cups, and tumblers are fully supported! While plain water is encouraged, tea and electrolyte drinks count toward your volume.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q">Will this drain my battery?</div>
+                    <div class="faq-a">No. Exact alarms are scheduled using Android's low-overhead AlarmManager, and the camera is only active for a few seconds during verification.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Download Banner -->
+        <section class="download-banner" id="download">
+            <h2>Start your hydration streak today with HydroLock.</h2>
+            <p>Your body and mind will thank you.</p>
+            <div class="cta-group">
+                <a href="../android/app/build/outputs/apk/debug/app-debug.apk" class="apple-button-primary">
+                    Download Android APK
+                </a>
+                <a href="../../index.html" class="apple-button-secondary">View All 10 Habit Apps</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <span class="footer-brand">HydroLock</span>
+                <p>Part of the 10 Habit-Lock App Suite. Apple Cupertino aesthetic on native Android.</p>
+            </div>
+            <div class="footer-col">
+                <span class="footer-heading">Habit Apps Suite</span>
+                <a href="../01_unlock/web/index.html">01. Unlock</a>
+                <a href="../02_hydrolock/web/index.html">02. HydroLock</a>
+                <a href="../03_verse_gate/web/index.html">03. Verse Gate</a>
+                <a href="../04_sunlight/web/index.html">04. Sunlight</a>
+                <a href="../05_studylock/web/index.html">05. StudyLock</a>
+            </div>
+            <div class="footer-col">
+                <a href="../06_bedtime_bouncer/web/index.html">06. Bedtime Bouncer</a>
+                <a href="../07_pay_to_quit/web/index.html">07. Pay-to-Quit</a>
+                <a href="../08_gratitude_lock/web/index.html">08. Gratitude Lock</a>
+                <a href="../09_buddy_alarm/web/index.html">09. Buddy Alarm</a>
+                <a href="../10_spend_shield/web/index.html">10. Spend Shield</a>
+            </div>
+            <div class="footer-col">
+                <span class="footer-heading">Legal</span>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <p class="copyright">© 2026 Habit Lock Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

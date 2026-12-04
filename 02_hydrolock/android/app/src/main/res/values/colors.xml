@@ -1,0 +1,10 @@
+<resources>
+    <color name="primary_accent">#06B6D4</color>
+    <color name="bg_dark">#0B0B0E</color>
+    <color name="surface_dark">#16161D</color>
+    <color name="surface_card">#20202A</color>
+    <color name="text_primary">#F4F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="border_glass">#2A2A38</color>
+    <color name="danger_red">#EF4444</color>
+</resources>

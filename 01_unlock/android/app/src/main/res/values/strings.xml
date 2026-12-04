@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unlock</string>
+    <string name="app_tagline">Scroll after you\'ve earned it.</string>
+    <string name="accessibility_service_desc">Enforces habit locks on selected apps and prompts for mission completion.</string>
+    <string name="mission_squats_title">20 Squats</string>
+    <string name="mission_pushups_title">10 Push-ups</string>
+    <string name="mission_walk_title">500 Steps</string>
+    <string name="mission_read_title">5-Min Micro Reading</string>
+    <string name="mission_breathe_title">2-Min Guided Breath</string>
+    <string name="lock_shield_title">App Locked</string>
+    <string name="lock_shield_subtitle">Scroll after you\'ve earned it.</string>
+    <string name="action_complete_mission">Complete a Mission (+15m)</string>
+    <string name="action_emergency_unlock">Emergency Unlock</string>
+    <string name="wallet_balance_format">%d min remaining</string>
+    <string name="streak_days_format">%d Days Streak</string>
+</resources>

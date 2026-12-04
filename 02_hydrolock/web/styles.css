@@ -1,0 +1,497 @@
+/* HydroLock Apple Cupertino Aesthetic */
+:root {
+    --bg-dark: #07090C;
+    --bg-surface: #0E1318;
+    --card-surface: rgba(16, 23, 30, 0.7);
+    --border-glass: rgba(6, 182, 212, 0.15);
+    --text-primary: #F5F8FA;
+    --text-secondary: #7F8C99;
+    --accent: #06B6D4;
+    --accent-rgb: 6, 182, 212;
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 24px;
+    --radius-pill: 9999px;
+    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body.apple-theme {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+/* Header */
+.site-header {
+    position: fixed;
+    top: 0; left: 0; width: 100%;
+    z-index: 1000;
+    background: rgba(7, 9, 12, 0.8);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid var(--border-glass);
+}
+.nav-container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.brand-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: 17px;
+}
+.brand-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+    box-shadow: 0 0 12px var(--accent);
+}
+.nav-links { display: flex; gap: 28px; }
+.nav-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--accent); }
+.apple-button-sm {
+    padding: 6px 14px;
+    background: rgba(6, 182, 212, 0.12);
+    border: 1px solid var(--border-glass);
+    color: var(--accent);
+    text-decoration: none;
+    border-radius: var(--radius-pill);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Hero Section */
+.hero-section {
+    max-width: 1120px;
+    margin: 110px auto 80px;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+}
+.apple-pill-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    background: rgba(6, 182, 212, 0.08);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-pill);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 24px;
+}
+.badge-glow {
+    width: 6px; height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--accent);
+}
+.hero-headline {
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    margin-bottom: 16px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #A5F3FC 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.hero-subheadline {
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--accent);
+    margin-bottom: 14px;
+}
+.hero-description {
+    font-size: 17px;
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+    max-width: 480px;
+}
+.cta-group { display: flex; gap: 16px; margin-bottom: 40px; }
+.apple-button-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    border-radius: var(--radius-pill);
+    background: var(--accent);
+    color: #041217;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(var(--accent-rgb), 0.35);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.apple-button-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(var(--accent-rgb), 0.5);
+}
+.apple-button-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text-primary);
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    border: 1px solid var(--border-glass);
+}
+.trust-stats {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-glass);
+}
+.stat-num { font-size: 18px; font-weight: 700; color: var(--text-primary); }
+.stat-label { font-size: 12px; color: var(--text-secondary); }
+.stat-separator { width: 1px; height: 24px; background: var(--border-glass); }
+
+/* Phone Frame & Bottle Simulation */
+.hero-device-wrapper { display: flex; justify-content: center; }
+.iphone-frame {
+    width: 320px;
+    height: 640px;
+    background: #0E1318;
+    border-radius: 50px;
+    border: 8px solid #1E2832;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 0 40px rgba(var(--accent-rgb), 0.2);
+    position: relative;
+    padding: 12px;
+}
+.dynamic-island {
+    position: absolute;
+    top: 18px; left: 50%;
+    transform: translateX(-50%);
+    width: 90px; height: 22px;
+    background: #000000;
+    border-radius: 20px;
+    z-index: 10;
+}
+.phone-screen {
+    height: 100%;
+    background: #07090C;
+    border-radius: 40px;
+    overflow: hidden;
+    padding: 24px 18px 18px;
+    display: flex;
+    flex-direction: column;
+}
+.sim-status-bar {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+}
+.sim-app-ui { display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.sim-badge {
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--accent);
+    border: 1px solid rgba(var(--accent-rgb), 0.3);
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+.sim-app-title { font-size: 18px; font-weight: 700; margin-top: 4px; }
+
+/* Liquid Wave Bottle */
+.bottle-container {
+    display: flex;
+    justify-content: center;
+    margin: 8px 0;
+}
+.bottle-glass {
+    width: 140px;
+    height: 190px;
+    border: 3px solid rgba(6, 182, 212, 0.4);
+    border-radius: 24px;
+    position: relative;
+    overflow: hidden;
+    background: rgba(6, 182, 212, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.liquid-wave {
+    position: absolute;
+    bottom: 0; left: 0; width: 100%;
+    background: linear-gradient(180deg, #06B6D4 0%, #0284C7 100%);
+    transition: height 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    opacity: 0.85;
+}
+.bottle-label {
+    position: relative;
+    z-index: 5;
+    text-align: center;
+}
+.bottle-label span {
+    display: block;
+    font-size: 20px;
+    font-weight: 800;
+    color: #FFFFFF;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+.bottle-label small {
+    font-size: 10px;
+    color: rgba(255,255,255,0.8);
+}
+.sim-thirst-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-glass);
+    border-radius: 14px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.thirst-icon { font-size: 20px; }
+.thirst-title { font-size: 12px; font-weight: 700; }
+.thirst-subtitle { font-size: 10px; color: var(--text-secondary); }
+.sim-action-btn {
+    border: none;
+    padding: 12px;
+    border-radius: 14px;
+    background: var(--accent);
+    color: #041217;
+    font-weight: 700;
+    font-size: 12px;
+    cursor: pointer;
+}
+.sim-secondary-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #EF4444;
+    padding: 8px;
+    border-radius: 12px;
+    font-size: 10px;
+    cursor: pointer;
+}
+.sim-toast {
+    font-size: 11px;
+    text-align: center;
+    color: var(--accent);
+    min-height: 16px;
+    font-weight: 500;
+}
+
+/* Calculator Section */
+.section-container { max-width: 1120px; margin: 100px auto; padding: 0 24px; }
+.section-header { text-align: center; margin-bottom: 50px; }
+.section-kicker {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    display: block;
+    margin-bottom: 8px;
+}
+.section-title { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; }
+
+.calc-card {
+    background: var(--card-surface);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: center;
+}
+.calc-inputs { display: flex; flex-direction: column; gap: 20px; }
+.input-group label {
+    display: block;
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+.input-group input, .input-group select {
+    width: 100%;
+    padding: 12px 16px;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    font-size: 15px;
+}
+.calc-result {
+    text-align: center;
+    padding: 32px;
+    background: rgba(6, 182, 212, 0.08);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+}
+.calc-result-kicker { font-size: 11px; font-weight: 700; color: var(--accent); }
+.calc-result-val {
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin: 8px 0;
+}
+.calc-result-sub { font-size: 13px; color: var(--text-secondary); }
+
+/* Proof Grid */
+.grid-2-proof {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+.proof-card {
+    background: var(--card-surface);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+    padding: 36px;
+}
+.proof-step {
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+.proof-card h3 { font-size: 22px; font-weight: 600; margin-bottom: 12px; }
+.proof-card p { font-size: 14px; color: var(--text-secondary); line-height: 1.5; margin-bottom: 24px; }
+.proof-img-placeholder {
+    height: 180px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bottle-mock {
+    width: 80px; height: 130px;
+    border: 2px solid var(--accent);
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.water-level {
+    position: absolute; bottom: 0; left: 0; width: 100%;
+    background: var(--accent);
+    opacity: 0.7;
+}
+.water-level.high { height: 85%; }
+.water-level.low { height: 25%; }
+.bottle-mock span {
+    position: relative; z-index: 2;
+    font-size: 11px; font-weight: 700; color: #FFF;
+}
+
+/* Bento, Pricing, FAQ */
+.bento-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
+.bento-card {
+    background: var(--card-surface);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+    padding: 36px 30px;
+}
+.bento-wide { grid-column: span 2; }
+.bento-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(6, 182, 212, 0.15);
+    color: var(--accent);
+    margin-bottom: 16px;
+}
+.bento-card h3 { font-size: 22px; font-weight: 600; margin-bottom: 10px; }
+.bento-card p { font-size: 15px; color: var(--text-secondary); line-height: 1.5; }
+
+.pricing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 800px; margin: 0 auto; }
+.pricing-card {
+    background: var(--card-surface);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+    padding: 36px;
+    position: relative;
+}
+.pricing-card.featured {
+    border-color: var(--accent);
+    background: linear-gradient(180deg, rgba(6, 182, 212, 0.1) 0%, var(--card-surface) 100%);
+}
+.featured-badge {
+    position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+    padding: 4px 14px; border-radius: var(--radius-pill);
+    font-size: 10px; font-weight: 700; background: var(--accent); color: #041217;
+}
+.pricing-plan { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+.pricing-price { font-size: 38px; font-weight: 700; margin-bottom: 8px; }
+.pricing-price span { font-size: 14px; color: var(--text-secondary); }
+.pricing-desc { font-size: 13px; color: var(--text-secondary); margin-bottom: 24px; }
+.pricing-features { list-style: none; margin-bottom: 32px; }
+.pricing-features li { font-size: 14px; margin-bottom: 12px; }
+.full-width { width: 100%; text-align: center; justify-content: center; }
+
+.faq-list { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+.faq-item {
+    background: var(--card-surface);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-md);
+    padding: 20px 24px;
+}
+.faq-q { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+.faq-a { font-size: 14px; color: var(--text-secondary); line-height: 1.5; }
+
+.download-banner {
+    max-width: 1120px; margin: 80px auto; padding: 60px 32px;
+    border-radius: 32px; border: 1px solid var(--border-glass);
+    background: linear-gradient(180deg, rgba(255,255,255,0.02) 0%, rgba(6, 182, 212, 0.15) 100%);
+    text-align: center;
+}
+.download-banner h2 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+.download-banner p { font-size: 17px; color: var(--text-secondary); margin-bottom: 32px; }
+.download-banner .cta-group { justify-content: center; }
+
+.site-footer { border-top: 1px solid var(--border-glass); padding: 60px 24px 40px; background: #040608; }
+.footer-container {
+    max-width: 1120px; margin: 0 auto;
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px;
+}
+.footer-brand { font-size: 18px; font-weight: 700; display: block; margin-bottom: 12px; }
+.footer-col p { font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+.footer-heading { font-size: 12px; font-weight: 700; display: block; margin-bottom: 14px; }
+.footer-col a {
+    display: block; font-size: 13px; color: var(--text-secondary);
+    text-decoration: none; margin-bottom: 10px;
+}
+.footer-col a:hover { color: var(--accent); }
+.copyright { margin-top: 20px; font-size: 11px; color: #55555C; }
+
+@media (max-width: 860px) {
+    .hero-section { grid-template-columns: 1fr; text-align: center; }
+    .hero-description, .cta-group, .trust-stats { margin-left: auto; margin-right: auto; justify-content: center; }
+    .calc-card, .grid-2-proof, .bento-grid, .pricing-grid, .footer-container { grid-template-columns: 1fr; }
+    .bento-wide { grid-column: span 1; }
+}

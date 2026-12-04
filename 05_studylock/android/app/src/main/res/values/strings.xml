@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">StudyLock</string>
+    <string name="app_tagline">Study first, play guilt-free.</string>
+    <string name="accessibility_service_desc">Enforces habit locks on selected apps and prompts for mission completion.</string>
+    <string name="lock_shield_title">App Locked</string>
+    <string name="lock_shield_subtitle">Pomodoro study lock: games stay locked until you pass a 3-question quiz on your notes.</string>
+    <string name="action_complete_mission">Snap Notes &amp; Take 3-Q Quiz</string>
+    <string name="action_emergency_unlock">Emergency Unlock (Breaks Streak)</string>
+    <string name="wallet_balance_format">%d min remaining</string>
+    <string name="streak_days_format">%d Days Streak</string>
+</resources>
+

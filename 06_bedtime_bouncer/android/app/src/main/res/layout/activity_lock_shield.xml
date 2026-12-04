@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FA1E1B4B" android:gravity="center" android:orientation="vertical" android:padding="32dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🕶️" android:textSize="64sp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="&quot;The club is closed. Go to sleep.&quot;" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold" />
+    <Button android:id="@+id/btnBribeBouncer" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="36dp" android:backgroundTint="@color/lavender" android:text="Bribe Bouncer: 30 Squats (+10m)" android:textColor="#000000" android:textStyle="bold" />
+</LinearLayout>

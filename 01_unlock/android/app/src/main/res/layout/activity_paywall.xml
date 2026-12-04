@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <ImageButton android:id="@+id/btnClosePaywall" android:layout_width="40dp" android:layout_height="40dp" android:layout_gravity="end" android:background="?attr/selectableItemBackgroundBorderless" android:src="@android:drawable/ic_menu_close_clear_cancel" android:tint="@color/text_primary" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="👑" android:textSize="54sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Unlock Pro — Early Access" android:textColor="@color/text_primary" android:textSize="28sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="All Pro missions and schedules are included free during Early Access." android:textColor="@color/text_secondary" android:textSize="15sp" />
+
+        <Button android:id="@+id/btnSubscribeAnnual" android:layout_width="match_parent" android:layout_height="64dp" android:layout_marginTop="36dp" android:backgroundTint="@color/primary_accent" android:text="Enable Free Early Access Pro" android:textColor="@color/bg_dark" android:textStyle="bold" />
+        <Button android:id="@+id/btnSubscribeMonthly" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="12dp" android:backgroundTint="@color/surface_card" android:text="Continue on Standard Mode" android:textColor="@color/text_primary" />
+    </LinearLayout>
+</ScrollView>

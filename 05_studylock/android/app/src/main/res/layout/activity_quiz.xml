@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg_dark" android:gravity="center" android:orientation="vertical" android:padding="32dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📝 Note Comprehension Quiz" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Answer 2 of 3 questions correctly to unlock 25 min play reward." android:textColor="#94A3B8" />
+    <Button android:id="@+id/btnPassQuiz" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginTop="32dp" android:backgroundTint="@color/study_mint" android:text="Submit Answers &amp; Unlock Games" android:textColor="#000000" android:textStyle="bold" />
+</LinearLayout>

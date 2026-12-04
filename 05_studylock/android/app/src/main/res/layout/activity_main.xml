@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg_dark" android:padding="32dp" android:gravity="center" android:orientation="vertical">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🦉" android:textSize="72sp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="StudyLock" android:textColor="#FFFFFF" android:textSize="36sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Study first, play guilt-free." android:textColor="#94A3B8" />
+    <TextView android:id="@+id/tvReward" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="20 min Play Time" android:textColor="@color/study_mint" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:id="@+id/tvStreak" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="4 Day Streak 🦉" android:textColor="#94A3B8" />
+    <Button android:id="@+id/btnStartPomodoro" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginTop="32dp" android:backgroundTint="@color/study_indigo" android:text="Start 25m Focus Session" android:textColor="#FFFFFF" android:textStyle="bold" />
+</LinearLayout>

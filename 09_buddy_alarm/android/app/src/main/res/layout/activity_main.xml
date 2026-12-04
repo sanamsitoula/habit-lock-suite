@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FFFFFF" android:padding="32dp" android:gravity="center" android:orientation="vertical">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⏰" android:textSize="72sp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Buddy Alarm" android:textColor="#18181B" android:textSize="36sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Don&#39;t let your friend down." android:textColor="#71717A" />
+    <TextView android:id="@+id/tvSquadStreak" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="12 Day Squad Streak 🔥" android:textColor="@color/buddy_coral" android:textSize="22sp" android:textStyle="bold" />
+    <Button android:id="@+id/btnVerifySelfie" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginTop="36dp" android:backgroundTint="@color/buddy_coral" android:text="Dismiss Alarm (Live Selfie)" android:textColor="#FFFFFF" android:textStyle="bold" />
+</LinearLayout>
+

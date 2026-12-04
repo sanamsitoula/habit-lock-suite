@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_dark"
+    android:padding="32dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🛑 APP LOCKED"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#16A34A"/>
+
+    <TextView
+        android:id="@+id/tvShieldApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Instagram"
+        android:textSize="20sp"
+        android:textColor="@color/text_primary"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tvShieldTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Put your money where your motivation is."
+        android:textSize="15sp"
+        android:textColor="@color/text_secondary"
+        android:gravity="center"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnDoMission"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Check In at Gym (GPS Verified)"
+        android:backgroundTint="#16A34A"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="40dp"/>
+
+    <Button
+        android:id="@+id/btnEmergencyUnlock"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Emergency Pass (Breaks Streak)"
+        android:backgroundTint="#262633"
+        android:textColor="@color/danger_red"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

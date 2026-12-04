@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Sunlight</string>
+    <string name="app_tagline">10 minutes of sun before 10 minutes of scrolling.</string>
+    <string name="accessibility_service_desc">Enforces habit locks on selected apps and prompts for mission completion.</string>
+    <string name="lock_shield_title">App Locked</string>
+    <string name="lock_shield_subtitle">Circadian rhythm lock: get outside into morning daylight to unlock your phone.</string>
+    <string name="action_complete_mission">Verify Sky &amp; Start 10m Outdoor</string>
+    <string name="action_emergency_unlock">Emergency Unlock (Breaks Streak)</string>
+    <string name="wallet_balance_format">%d min remaining</string>
+    <string name="streak_days_format">%d Days Streak</string>
+</resources>
+

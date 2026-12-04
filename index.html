@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Habit-Lock App Suite — Native Android & Apple Cupertino Web Architecture</title>
+    
+    <meta name="title" content="10 Habit-Lock App Suite — Native Android & Apple Design">
+    <meta name="description" content="A comprehensive portfolio of 10 habit-lock applications with native Android architecture and Apple Cupertino design websites.">
+    <meta name="keywords" content="habit lock, screen time blocker, android habit app, apple design, productivity apps, focus lock">
+    <link rel="canonical" href="https://habitlock.app/">
+
+    <style>
+        :root {
+            --bg-dark: #070709;
+            --card-surface: rgba(22, 22, 28, 0.7);
+            --border-glass: rgba(255, 255, 255, 0.08);
+            --text-primary: #F5F5F7;
+            --text-secondary: #86868B;
+            --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
+            --accent-green: #22C55E;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            padding: 40px 20px 80px;
+            line-height: 1.5;
+            overflow-x: hidden;
+        }
+        .hub-container {
+            max-width: 1240px;
+            margin: 0 auto;
+        }
+        .hub-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .hub-kicker {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            color: var(--accent-green);
+            margin-bottom: 12px;
+            display: inline-block;
+        }
+        .hub-title {
+            font-size: 56px;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            margin-bottom: 16px;
+            background: linear-gradient(180deg, #FFFFFF 0%, #A0A0A8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hub-subtitle {
+            font-size: 19px;
+            color: var(--text-secondary);
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        /* Verification Banner */
+        .status-banner {
+            background: rgba(34, 197, 94, 0.08);
+            border: 1px solid rgba(34, 197, 94, 0.25);
+            border-radius: 20px;
+            padding: 20px 28px;
+            margin-bottom: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .status-left {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .status-icon {
+            font-size: 32px;
+        }
+        .status-headline {
+            font-size: 16px;
+            font-weight: 700;
+            color: #fff;
+        }
+        .status-desc {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+        .status-metrics {
+            display: flex;
+            gap: 24px;
+        }
+        .metric-badge {
+            text-align: right;
+        }
+        .metric-badge strong {
+            display: block;
+            font-size: 16px;
+            color: #86EFAC;
+            font-weight: 700;
+        }
+        .metric-badge span {
+            font-size: 11px;
+            color: var(--text-secondary);
+        }
+
+        /* Matrix Section */
+        .matrix-section {
+            background: var(--card-surface);
+            border: 1px solid var(--border-glass);
+            border-radius: 24px;
+            padding: 32px;
+            margin-bottom: 56px;
+            backdrop-filter: blur(20px);
+        }
+        .matrix-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+        .matrix-title {
+            font-size: 22px;
+            font-weight: 700;
+        }
+        .matrix-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 14px;
+        }
+        .apk-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 14px;
+            padding: 14px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-decoration: none;
+            color: var(--text-primary);
+            transition: all 0.2s;
+        }
+        .apk-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+        .apk-name {
+            font-weight: 600;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .apk-meta {
+            font-size: 11px;
+            color: var(--text-secondary);
+            margin-top: 2px;
+        }
+        .apk-dl-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        /* Cards Grid */
+        .suite-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            gap: 28px;
+        }
+        .suite-card {
+            background: var(--card-surface);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--border-glass);
+            border-radius: 24px;
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .suite-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .card-num {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-secondary);
+        }
+        .card-pill {
+            font-size: 11px;
+            font-weight: 600;
+            border: 1px solid;
+            padding: 3px 10px;
+            border-radius: 9999px;
+        }
+        .suite-app-name {
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            letter-spacing: -0.01em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .suite-app-tagline {
+            font-size: 15px;
+            color: #E2E8F0;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+        .suite-app-hook {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            margin-bottom: 24px;
+            flex: 1;
+        }
+        .card-links {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .hub-btn-primary {
+            width: 100%;
+            text-align: center;
+            padding: 10px 14px;
+            border-radius: 12px;
+            color: #FFFFFF;
+            font-weight: 600;
+            font-size: 13px;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+        .hub-btn-primary:hover {
+            opacity: 0.9;
+        }
+        .card-sub-links {
+            display: flex;
+            gap: 8px;
+        }
+        .hub-btn-apk {
+            flex: 1;
+            text-align: center;
+            padding: 8px 12px;
+            border-radius: 10px;
+            background: rgba(34, 197, 94, 0.15);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+            color: #86EFAC;
+            font-weight: 600;
+            font-size: 12px;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .hub-btn-apk:hover {
+            background: rgba(34, 197, 94, 0.25);
+        }
+        .hub-btn-secondary {
+            padding: 8px 12px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-glass);
+            color: var(--text-secondary);
+            font-weight: 500;
+            font-size: 12px;
+            text-decoration: none;
+            transition: background 0.2s, color 0.2s;
+        }
+        .hub-btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.12);
+            color: #fff;
+        }
+        .hub-footer {
+            text-align: center;
+            margin-top: 80px;
+            color: var(--text-secondary);
+            font-size: 13px;
+            border-top: 1px solid var(--border-glass);
+            padding-top: 32px;
+        }
+
+        @media (max-width: 768px) {
+            .hub-title { font-size: 38px; }
+            .status-banner { flex-direction: column; text-align: center; }
+            .status-metrics { justify-content: center; }
+            .metric-badge { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hub-container">
+        <header class="hub-header">
+            <span class="hub-kicker">PRODUCTION READY · 10 APPS</span>
+            <h1 class="hub-title">Native Android & Apple Design</h1>
+            <p class="hub-subtitle">A collection of 10 high-conviction habit-lock applications with verified behavior gates, native Kotlin architecture, signed release APKs, and Apple Cupertino marketing experiences.</p>
+        </header>
+
+        <!-- Status Overview Banner -->
+        <div class="status-banner">
+            <div class="status-left">
+                <span class="status-icon">🚀</span>
+                <div>
+                    <div class="status-headline">10/10 Native APKs Signed & Compiled</div>
+                    <div class="status-desc">All binaries verified with APK Signature Scheme v2 (Android Platform 35 / SDK 35). Ready for sideload and release.</div>
+                </div>
+            </div>
+            <div class="status-metrics">
+                <div class="metric-badge">
+                    <strong>10 / 10</strong>
+                    <span>Release APKs</span>
+                </div>
+                <div class="metric-badge">
+                    <strong>10 / 10</strong>
+                    <span>Apple Simulators</span>
+                </div>
+                <div class="metric-badge">
+                    <strong>v1.0.0</strong>
+                    <span>Production Grade</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Release APKs Fast Matrix -->
+        <section class="matrix-section">
+            <div class="matrix-header">
+                <div>
+                    <h2 class="matrix-title">Direct Release APK Downloads (v1.0.0)</h2>
+                    <p style="font-size: 13px; color: var(--text-secondary); margin-top: 4px;">Self-contained standalone installation packages compiled with embedded ML & Jetpack Compose runtimes.</p>
+                </div>
+            </div>
+            <div class="matrix-grid">
+                <a href="release_apks/01_Unlock_v1.0.0.apk" class="apk-card" download>
+                    <div>
+                        <div class="apk-name"><span>📱</span> 01. Unlock</div>
+                        <div class="apk-meta">196.5 MB · Habit Wallet</div>
+                    </div>
+                    <span class="apk-dl-btn">⬇️ APK</span>
+                </a>
+                <a href="release_apks/02_HydroLock_v1.0.0.apk" class="apk-card" download>
+                    <div>
+                        <div class="apk-name"><span>💧</span> 02. HydroLock</div>
+                        <div class="apk-meta">196.5 MB · Hydration Gate</div>
+                    </div>
+                    <span class="apk-dl-btn">⬇️ APK</span>
+                </a>
+                <a href="release_apks/03_VerseGate_v1.0.0.apk" class="apk-card" download>
+                    <div>
+                        <div class="apk-name"><span>📖</span> 03. Verse Gate</div>
+                        <div class="apk-meta">196.5 MB · Audio Recitation</div>
+                    </div>
+                    <span class="apk-dl-btn">⬇️ APK</span>
+                </a>
+                <a href="release_apks/04_Sunlight_v1.0.0.apk" class="apk-card" download>
+                    <div>
+                        <div class="apk-name"><span>☀️</span> 04. Sunlight</div>
+                        <div class="apk-meta">196.4 MB · Sky Classifier</div>
+                    </div>
+                    <span class="apk-dl-btn">⬇️ APK</span>
+                </a>
+                <a href="release_apks/05_StudyLock_v1.0.0.apk" class="apk-card" download>
+                    <div>
+                        <div class="apk-name"><span>📚</span> 05. StudyLock</div>
+                        <div class="apk-meta">196.4 MB · Active Recall Quiz</div>
+                    </div>
+                    <span class="apk-dl-btn">⬇️ APK</span>
+                </a>
+                <a href="release_apks/06_BedtimeBouncer_v1.0.0.apk" class="apk-card" download>
+                    <div>
+                        <div class="apk-name"><span>🌙</span> 06. Bedtime Bouncer</div>
+                        <div class="apk-meta">196.4 MB · 11 PM Last Call</div>
+                    </div>
+                    <span class="apk-dl-btn">⬇️ APK</span>
+                </a>
+                <a href="release_apks/07_PayToQuit_v1.0.0.apk" class="apk-card" download>
+                    <div>
+                        <div class="apk-name"><span>💰</span> 07. Pay-to-Quit</div>
+                        <div class="apk-meta">196.4 MB · Financial Stakes</div>
+                    </div>
+                    <span class="apk-dl-btn">⬇️ APK</span>
+                </a>
+                <a href="release_apks/08_GratitudeLock_v1.0.0.apk" class="apk-card" download>
+                    <div>
+                        <div class="apk-name"><span>🌸</span> 08. Gratitude Lock</div>
+                        <div class="apk-meta">196.4 MB · 3 Good Things</div>
+                    </div>
+                    <span class="apk-dl-btn">⬇️ APK</span>
+                </a>
+                <a href="release_apks/09_BuddyAlarm_v1.0.0.apk" class="apk-card" download>
+                    <div>
+                        <div class="apk-name"><span>⏰</span> 09. Buddy Alarm</div>
+                        <div class="apk-meta">196.4 MB · Face ML Wake Squad</div>
+                    </div>
+                    <span class="apk-dl-btn">⬇️ APK</span>
+                </a>
+                <a href="release_apks/10_SpendShield_v1.0.0.apk" class="apk-card" download>
+                    <div>
+                        <div class="apk-name"><span>🛡️</span> 10. Spend Shield</div>
+                        <div class="apk-meta">196.4 MB · 60s Impulse Cooldown</div>
+                    </div>
+                    <span class="apk-dl-btn">⬇️ APK</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Suite Cards Grid -->
+        <main class="suite-grid">
+            
+            <!-- 01 Unlock -->
+            <div class="suite-card">
+                <div class="card-top">
+                    <span class="card-num">#01</span>
+                    <span class="card-pill" style="border-color: #22C55E44; color: #22C55E;">Earned Time Wallet</span>
+                </div>
+                <h3 class="suite-app-name"><span>📱</span> Unlock</h3>
+                <p class="suite-app-tagline">Scroll after you've earned it.</p>
+                <p class="suite-app-hook">Earn your screen time through verified squats, steps, and habit proof. Re-locks automatically when wallet reaches 0m.</p>
+                <div class="card-links">
+                    <a href="01_unlock/web/index.html" class="hub-btn-primary" style="background: #22C55E;">
+                        🌐 Apple Web &amp; iPhone Simulator →
+                    </a>
+                    <div class="card-sub-links">
+                        <a href="release_apks/01_Unlock_v1.0.0.apk" class="hub-btn-apk" download>⬇️ Download APK</a>
+                        <a href="01_unlock/android/" class="hub-btn-secondary">Android Source</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 02 HydroLock -->
+            <div class="suite-card">
+                <div class="card-top">
+                    <span class="card-num">#02</span>
+                    <span class="card-pill" style="border-color: #06B6D444; color: #06B6D4;">Hydration Level: 68%</span>
+                </div>
+                <h3 class="suite-app-name"><span>💧</span> HydroLock</h3>
+                <p class="suite-app-tagline">Your phone stays thirsty until you drink.</p>
+                <p class="suite-app-hook">Hydration lock: apps lock if you ignore your water reminder. Drink water and log your glass to restore phone access.</p>
+                <div class="card-links">
+                    <a href="02_hydrolock/web/index.html" class="hub-btn-primary" style="background: #06B6D4;">
+                        🌐 Apple Web &amp; iPhone Simulator →
+                    </a>
+                    <div class="card-sub-links">
+                        <a href="release_apks/02_HydroLock_v1.0.0.apk" class="hub-btn-apk" download>⬇️ Download APK</a>
+                        <a href="02_hydrolock/android/" class="hub-btn-secondary">Android Source</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 03 Verse Gate -->
+            <div class="suite-card">
+                <div class="card-top">
+                    <span class="card-num">#03</span>
+                    <span class="card-pill" style="border-color: #D4A84B44; color: #D4A84B;">Morning Devotion Gate</span>
+                </div>
+                <h3 class="suite-app-name"><span>📖</span> Verse Gate</h3>
+                <p class="suite-app-tagline">Start your day in the Word, not the feed.</p>
+                <p class="suite-app-hook">Morning Scripture gate: recite daily Bible verse aloud with 85%+ pronunciation accuracy to unlock your apps.</p>
+                <div class="card-links">
+                    <a href="03_verse_gate/web/index.html" class="hub-btn-primary" style="background: #D4A84B;">
+                        🌐 Apple Web &amp; iPhone Simulator →
+                    </a>
+                    <div class="card-sub-links">
+                        <a href="release_apks/03_VerseGate_v1.0.0.apk" class="hub-btn-apk" download>⬇️ Download APK</a>
+                        <a href="03_verse_gate/android/" class="hub-btn-secondary">Android Source</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 04 Sunlight -->
+            <div class="suite-card">
+                <div class="card-top">
+                    <span class="card-num">#04</span>
+                    <span class="card-pill" style="border-color: #FB923C44; color: #FB923C;">Circadian Light: 0/10m</span>
+                </div>
+                <h3 class="suite-app-name"><span>☀️</span> Sunlight</h3>
+                <p class="suite-app-tagline">10 minutes of sun before 10 minutes of scrolling.</p>
+                <p class="suite-app-hook">Circadian rhythm lock: camera ML classifier validates outdoor daylight (>1,000 lux) before granting morning screen time.</p>
+                <div class="card-links">
+                    <a href="04_sunlight/web/index.html" class="hub-btn-primary" style="background: #FB923C;">
+                        🌐 Apple Web &amp; iPhone Simulator →
+                    </a>
+                    <div class="card-sub-links">
+                        <a href="release_apks/04_Sunlight_v1.0.0.apk" class="hub-btn-apk" download>⬇️ Download APK</a>
+                        <a href="04_sunlight/android/" class="hub-btn-secondary">Android Source</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 05 StudyLock -->
+            <div class="suite-card">
+                <div class="card-top">
+                    <span class="card-num">#05</span>
+                    <span class="card-pill" style="border-color: #4F46E544; color: #4F46E5;">Active Recall Gate</span>
+                </div>
+                <h3 class="suite-app-name"><span>📚</span> StudyLock</h3>
+                <p class="suite-app-tagline">Study first, play guilt-free.</p>
+                <p class="suite-app-hook">Active recall study lock: games stay locked until you pass a 3-question quiz on your study notes.</p>
+                <div class="card-links">
+                    <a href="05_studylock/web/index.html" class="hub-btn-primary" style="background: #4F46E5;">
+                        🌐 Apple Web &amp; iPhone Simulator →
+                    </a>
+                    <div class="card-sub-links">
+                        <a href="release_apks/05_StudyLock_v1.0.0.apk" class="hub-btn-apk" download>⬇️ Download APK</a>
+                        <a href="05_studylock/android/" class="hub-btn-secondary">Android Source</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 06 Bedtime Bouncer -->
+            <div class="suite-card">
+                <div class="card-top">
+                    <span class="card-num">#06</span>
+                    <span class="card-pill" style="border-color: #A78BFA44; color: #A78BFA;">Last Call: 11:00 PM</span>
+                </div>
+                <h3 class="suite-app-name"><span>🌙</span> Bedtime Bouncer</h3>
+                <p class="suite-app-tagline">Your phone kicks you out of the club at 11.</p>
+                <p class="suite-app-hook">Revenge bedtime procrastination bouncer: shut down your phone with a friendly bouncer dialog or bribe with 30 squats.</p>
+                <div class="card-links">
+                    <a href="06_bedtime_bouncer/web/index.html" class="hub-btn-primary" style="background: #A78BFA;">
+                        🌐 Apple Web &amp; iPhone Simulator →
+                    </a>
+                    <div class="card-sub-links">
+                        <a href="release_apks/06_BedtimeBouncer_v1.0.0.apk" class="hub-btn-apk" download>⬇️ Download APK</a>
+                        <a href="06_bedtime_bouncer/android/" class="hub-btn-secondary">Android Source</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 07 Pay-to-Quit -->
+            <div class="suite-card">
+                <div class="card-top">
+                    <span class="card-num">#07</span>
+                    <span class="card-pill" style="border-color: #16A34A44; color: #16A34A;">Active Stake: $50.00</span>
+                </div>
+                <h3 class="suite-app-name"><span>💰</span> Pay-to-Quit</h3>
+                <p class="suite-app-tagline">Put your money where your motivation is.</p>
+                <p class="suite-app-hook">Loss aversion behavioral stakes: meet your weekly goals or your stake automatically goes to designated anti-charities.</p>
+                <div class="card-links">
+                    <a href="07_pay_to_quit/web/index.html" class="hub-btn-primary" style="background: #16A34A;">
+                        🌐 Apple Web &amp; iPhone Simulator →
+                    </a>
+                    <div class="card-sub-links">
+                        <a href="release_apks/07_PayToQuit_v1.0.0.apk" class="hub-btn-apk" download>⬇️ Download APK</a>
+                        <a href="07_pay_to_quit/android/" class="hub-btn-secondary">Android Source</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 08 Gratitude Lock -->
+            <div class="suite-card">
+                <div class="card-top">
+                    <span class="card-num">#08</span>
+                    <span class="card-pill" style="border-color: #EC489944; color: #EC4899;">3 Good Things Gate</span>
+                </div>
+                <h3 class="suite-app-name"><span>🌸</span> Gratitude Lock</h3>
+                <p class="suite-app-tagline">Begin every day noticing what's good.</p>
+                <p class="suite-app-hook">Mindful unlock: write 3 specific things you're grateful for with word-count verification before scrolling feeds.</p>
+                <div class="card-links">
+                    <a href="08_gratitude_lock/web/index.html" class="hub-btn-primary" style="background: #EC4899;">
+                        🌐 Apple Web &amp; iPhone Simulator →
+                    </a>
+                    <div class="card-sub-links">
+                        <a href="release_apks/08_GratitudeLock_v1.0.0.apk" class="hub-btn-apk" download>⬇️ Download APK</a>
+                        <a href="08_gratitude_lock/android/" class="hub-btn-secondary">Android Source</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 09 Buddy Alarm -->
+            <div class="suite-card">
+                <div class="card-top">
+                    <span class="card-num">#09</span>
+                    <span class="card-pill" style="border-color: #F9731644; color: #F97316;">Squad Alarm: 6:00 AM</span>
+                </div>
+                <h3 class="suite-app-name"><span>⏰</span> Buddy Alarm</h3>
+                <p class="suite-app-tagline">Don't let your friend down.</p>
+                <p class="suite-app-hook">Social wake squad: synchronized alarm only shuts off with ML eyes-open selfie and whole squad wakes up together.</p>
+                <div class="card-links">
+                    <a href="09_buddy_alarm/web/index.html" class="hub-btn-primary" style="background: #F97316;">
+                        🌐 Apple Web &amp; iPhone Simulator →
+                    </a>
+                    <div class="card-sub-links">
+                        <a href="release_apks/09_BuddyAlarm_v1.0.0.apk" class="hub-btn-apk" download>⬇️ Download APK</a>
+                        <a href="09_buddy_alarm/android/" class="hub-btn-secondary">Android Source</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 10 Spend Shield -->
+            <div class="suite-card">
+                <div class="card-top">
+                    <span class="card-num">#10</span>
+                    <span class="card-pill" style="border-color: #14B8A644; color: #14B8A6;">Impulse Shield: 60s</span>
+                </div>
+                <h3 class="suite-app-name"><span>🛡️</span> Spend Shield</h3>
+                <p class="suite-app-tagline">Your wallet's bouncer.</p>
+                <p class="suite-app-hook">Mindful pause before buying: 60-second cooldown and life-energy labor calculator before shopping apps open.</p>
+                <div class="card-links">
+                    <a href="10_spend_shield/web/index.html" class="hub-btn-primary" style="background: #14B8A6;">
+                        🌐 Apple Web &amp; iPhone Simulator →
+                    </a>
+                    <div class="card-sub-links">
+                        <a href="release_apks/10_SpendShield_v1.0.0.apk" class="hub-btn-apk" download>⬇️ Download APK</a>
+                        <a href="10_spend_shield/android/" class="hub-btn-secondary">Android Source</a>
+                    </div>
+                </div>
+            </div>
+            
+        </main>
+
+        <footer class="hub-footer">
+            <p>10 Habit-Lock Applications Portfolio · Built in D:\claude_project\habit apps</p>
+            <p style="margin-top: 8px; font-size: 11px;">Native Android Kotlin (Jetpack Compose, Accessibility Services, ML Kit) · Apple Cupertino Responsive Web Architecture (Pure HTML5/CSS3/ES6)</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_cream"
+    android:orientation="vertical"
+    android:padding="28dp">
+
+    <TextView android:id="@+id/tvVerseRefRecite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Matthew 6:33" android:textColor="@color/primary_gold" android:textSize="20sp" android:textStyle="bold" />
+    <TextView android:id="@+id/tvVerseBodyRecite" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:lineSpacingExtra="6dp" android:text="&quot;But seek first God&#39;s Kingdom and his righteousness...&quot;" android:textColor="@color/text_navy" android:textSize="22sp" />
+
+    <TextView android:id="@+id/tvLiveTranscript" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="24dp" android:hint="Your recitation will appear here as you speak..." android:textColor="#64748B" android:textSize="16sp" />
+
+    <TextView android:id="@+id/tvReciteStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:text="Tap mic and recite aloud" android:textColor="@color/text_navy" android:textStyle="bold" />
+
+    <Button android:id="@+id/btnStartRecite" android:layout_width="match_parent" android:layout_height="60dp" android:backgroundTint="@color/text_navy" android:text="🎙️ Tap to Recite" android:textColor="@color/bg_cream" android:textSize="16sp" android:textStyle="bold" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FFFFFF" android:padding="32dp" android:gravity="center" android:orientation="vertical">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🛑" android:textSize="72sp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Spend Shield" android:textColor="@color/spend_teal" android:textSize="36sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your wallet&#39;s bouncer." android:textColor="#64748B" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="60-SECOND MINDFUL PAUSE" android:textColor="#0F766E" android:textStyle="bold" />
+    <TextView android:id="@+id/tvPauseTimer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="60s" android:textColor="@color/spend_teal" android:textSize="64sp" android:textStyle="bold" />
+    <Button android:id="@+id/btnSkipPurchase" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginTop="32dp" android:backgroundTint="@color/spend_teal" android:text="Skip It &amp; Save Money 🎉" android:textColor="#FFFFFF" android:textStyle="bold" />
+</LinearLayout>
+

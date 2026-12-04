@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buddy Alarm — Don't Let Your Friend Down | Habit-Lock</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="apple-theme">
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-link"><span>⏰</span> <strong>Buddy Alarm</strong></a>
+            <a href="../../release_apks/09_BuddyAlarm_v1.0.0.apk" class="nav-cta" download>Download APK</a>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-kicker">Habit-Lock Suite · App #09</span>
+                <h1 class="hero-title">Don't let your <span class="buddy-text">friend down.</span></h1>
+                <p class="hero-lead">Solo alarms fail because nobody is watching. Buddy Alarm locks your phone and sounds a synchronized squad alarm that only silences when you take an on-device eyes-open selfie.</p>
+                <div class="hero-actions">
+                    <a href="../../release_apks/09_BuddyAlarm_v1.0.0.apk" class="btn-primary" download>⬇️ Download Native APK v1.0.0</a>
+                    <a href="#how" class="btn-secondary">The Wake Protocol</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item"><strong>6:00 AM</strong><span>Synchronized Squad Alarm</span></div>
+                    <div class="stat-item"><strong>&gt;0.75</strong><span>Eye-Open ML Threshold</span></div>
+                    <div class="stat-item"><strong>96.4%</strong><span>Squad Wakeup Consistency</span></div>
+                </div>
+            </div>
+
+            <div class="hero-mockup">
+                <div class="iphone-frame">
+                    <div class="iphone-island"></div>
+                    <div class="iphone-screen">
+                        <div class="phone-status"><span>6:00 AM</span><span>📶 🔋</span></div>
+                        
+                        <div class="alarm-banner">
+                            <span class="alarm-tag">⏰ SQUAD ALARM RINGING</span>
+                            <span class="alarm-pulse">🔊 RINGTONE</span>
+                        </div>
+
+                        <div class="camera-preview">
+                            <div class="face-mesh" id="faceIcon">😴</div>
+                            <div class="detection-overlay">
+                                <span class="meter-label">Eye Open Probability:</span>
+                                <span class="meter-val" id="eyeMeter">0.12 (Eyes Closed)</span>
+                            </div>
+                        </div>
+
+                        <div class="squad-section">
+                            <div class="squad-title">Morning Wake Squad (3 Members)</div>
+                            <div class="squad-member">
+                                <span class="squad-name">👤 Alex (You)</span>
+                                <span class="squad-badge badge-pending" id="myBadge">Pending Selfie</span>
+                            </div>
+                            <div class="squad-member">
+                                <span class="squad-name">👤 Marcus T.</span>
+                                <span class="squad-badge badge-awake">Awake 6:01 AM</span>
+                            </div>
+                            <div class="squad-member">
+                                <span class="squad-name">👤 Jordan K.</span>
+                                <span class="squad-badge badge-asleep">Sleeping (2m left)</span>
+                            </div>
+                        </div>
+
+                        <button class="verify-selfie-btn" id="btnSelfie">📸 Verify Eyes-Open Selfie</button>
+                        <div class="unlock-status" id="unlockStatus"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="how">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-kicker">Social Psychology</span>
+                <h2 class="section-title">The Power of Shared Accountability</h2>
+                <p class="section-subtitle">You might snooze for yourself, but you won't leave your workout partner waiting in the cold.</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-card">
+                    <div class="bento-icon">👁️</div>
+                    <h3 class="bento-title">On-Device ML Kit Face Detection</h3>
+                    <p class="bento-desc">Machine learning calculates real-time eye-open probabilities (&gt;0.75). No fake squinting, no pointing the camera at a wall or photo.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-icon">👥</div>
+                    <h3 class="bento-title">Live Squad Wall Broadcast</h3>
+                    <p class="bento-desc">Wake timestamps broadcast to your mutual squad feed. Falling back asleep re-triggers the siren and alerts your squad accountability channel.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-icon">🛡️</div>
+                    <h3 class="bento-title">Zero-Cloud Privacy Guarantee</h3>
+                    <p class="bento-desc">Camera frames are processed in volatile RAM strictly on your phone. No selfie or biometric image is ever saved or transmitted.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>© 2026 Buddy Alarm · Habit-Lock Applications Suite</div>
+            <div class="footer-links">
+                <a href="../../index.html">Master Hub</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

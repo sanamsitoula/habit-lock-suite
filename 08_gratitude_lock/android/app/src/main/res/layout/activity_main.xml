@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg_cream" android:padding="28dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🌸 3 Good Things" android:textColor="#1E293B" android:textSize="28sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Notice what is good before opening social media." android:textColor="#64748B" />
+        <EditText android:id="@+id/etItem1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:hint="1. Someone who helped you recently..." />
+        <EditText android:id="@+id/etItem2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="2. A small sensory joy yesterday..." />
+        <EditText android:id="@+id/etItem3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="3. Something you are grateful for right now..." />
+        <Button android:id="@+id/btnSaveGratitude" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginTop="32dp" android:backgroundTint="#1E293B" android:text="Bloom Garden &amp; Unlock Apps 🌸" android:textColor="@color/bg_cream" android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

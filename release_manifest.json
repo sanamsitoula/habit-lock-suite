@@ -1,0 +1,72 @@
+﻿[
+    {
+        "app":  "01_unlock",
+        "status":  "VERIFIED",
+        "aabBytes":  29046883,
+        "apkBytes":  74469635,
+        "phoneShots":  5
+    },
+    {
+        "app":  "02_hydrolock",
+        "status":  "VERIFIED",
+        "aabBytes":  24619148,
+        "apkBytes":  47740030,
+        "phoneShots":  3
+    },
+    {
+        "app":  "03_verse_gate",
+        "status":  "VERIFIED",
+        "aabBytes":  2281652,
+        "apkBytes":  1665626,
+        "phoneShots":  3
+    },
+    {
+        "app":  "04_sunlight",
+        "status":  "VERIFIED",
+        "aabBytes":  23520444,
+        "apkBytes":  46941584,
+        "phoneShots":  2
+    },
+    {
+        "app":  "05_studylock",
+        "status":  "VERIFIED",
+        "aabBytes":  21432263,
+        "apkBytes":  44548477,
+        "phoneShots":  2
+    },
+    {
+        "app":  "06_bedtime_bouncer",
+        "status":  "VERIFIED",
+        "aabBytes":  2247678,
+        "apkBytes":  1639336,
+        "phoneShots":  2
+    },
+    {
+        "app":  "07_pay_to_quit",
+        "status":  "VERIFIED",
+        "aabBytes":  2248444,
+        "apkBytes":  1642548,
+        "phoneShots":  2
+    },
+    {
+        "app":  "08_gratitude_lock",
+        "status":  "VERIFIED",
+        "aabBytes":  2252560,
+        "apkBytes":  1641574,
+        "phoneShots":  2
+    },
+    {
+        "app":  "09_buddy_alarm",
+        "status":  "VERIFIED",
+        "aabBytes":  20488373,
+        "apkBytes":  39290989,
+        "phoneShots":  2
+    },
+    {
+        "app":  "10_spend_shield",
+        "status":  "VERIFIED",
+        "aabBytes":  2248519,
+        "apkBytes":  1641218,
+        "phoneShots":  2
+    }
+]

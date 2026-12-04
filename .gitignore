@@ -1,0 +1,24 @@
+# Tools, local SDKs, and binaries
+.tools/
+release_apks/
+release_bundles/
+*.aab
+*.apk
+
+# Keystores and secrets
+*.jks
+*.keystore
+key.properties
+local.properties
+play-service-account.json
+*.env
+
+# Gradle & IDE caches
+.gradle/
+**/.gradle/
+**/build/
+**/.idea/
+*.iml
+.DS_Store
+Thumbs.db
+__pycache__/

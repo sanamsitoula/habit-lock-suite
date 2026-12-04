@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HYDROLOCK PRO"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_accent"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reclaim Full Health"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginTop="6dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/surface_card"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginTop="28dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✓ Lock unlimited distracting apps"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✓ Unlock Plant Companion Avatar"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✓ Smart Bottle recognition mode"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✓ Health Connect &amp; Google Fit sync"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✓ Streak Freeze &amp; Cloud Backup"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSubscribeAnnual"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Activate Free Early Access Pro"
+            android:backgroundTint="@color/primary_accent"
+            android:textColor="#041217"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp"/>
+
+        <Button
+            android:id="@+id/btnSubscribeMonthly"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Continue Standard Mode"
+            android:backgroundTint="@color/surface_card"
+            android:textColor="@color/text_primary"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnClosePaywall"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Not Now"
+            android:backgroundTint="?android:attr/selectableItemBackground"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

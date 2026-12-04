@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- Top Bar with Nav Icons -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HYDROLOCK"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_accent"
+                android:layout_centerVertical="true"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:orientation="horizontal">
+
+                <ImageButton
+                    android:id="@+id/btnNavHistory"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:src="@drawable/ic_history"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="History"/>
+
+                <ImageButton
+                    android:id="@+id/btnNavSettings"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:src="@drawable/ic_settings"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Settings"/>
+            </LinearLayout>
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your phone stays thirsty until you drink."
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Animated Water Progress Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/surface_card"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:layout_marginTop="20dp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/ivPlantStatus"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/ic_plant_happy"
+                android:contentDescription="Plant Status"/>
+
+            <TextView
+                android:id="@+id/tvLoggedMl"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1,250 / 2,500 ml"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/tvThirstStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Status: Well Hydrated 💧"
+                android:textSize="14sp"
+                android:textColor="@color/primary_accent"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:id="@+id/tvStreakDisplay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5 Days Hydrated Streak 🔥"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Primary Action: 2-Stage Camera Verification -->
+        <Button
+            android:id="@+id/btnVerifiedDrink"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Verify Drink with Camera (2-Stage)"
+            android:backgroundTint="@color/primary_accent"
+            android:textColor="#041217"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <Button
+            android:id="@+id/btnQuickLog"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Quick Log 250ml (No Photo)"
+            android:backgroundTint="@color/surface_card"
+            android:textColor="@color/text_primary"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnSimulateThirst"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Test Overdue Alarm (Lock Apps)"
+            android:backgroundTint="#262633"
+            android:textColor="@color/danger_red"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnUpgradePro"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="⭐ Upgrade to HydroLock Pro"
+            android:backgroundTint="#0F2B33"
+            android:textColor="@color/primary_accent"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</ScrollView>

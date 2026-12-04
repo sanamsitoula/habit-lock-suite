@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <!-- Step 1: Problem -->
+    <LinearLayout
+        android:id="@+id/layoutStep1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📱" android:textSize="64sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="The 96-Checks Trap" android:textColor="@color/text_primary" android:textSize="26sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:text="The average person checks their phone 96 times a day and loses over 3.5 hours to passive doomscrolling.\n\nUnlock breaks this unconscious reflex." android:textColor="@color/text_secondary" android:textSize="16sp" />
+    </LinearLayout>
+
+    <!-- Step 2: Locked Apps -->
+    <LinearLayout
+        android:id="@+id/layoutStep2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔒" android:textSize="64sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Choose Apps to Lock" android:textColor="@color/text_primary" android:textSize="26sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:text="We have pre-selected Instagram, TikTok, YouTube, X, Snapchat, and Reddit.\n\nYou only unlock them after completing a physical or mental mission." android:textColor="@color/text_secondary" android:textSize="16sp" />
+    </LinearLayout>
+
+    <!-- Step 3: Daily Limit -->
+    <LinearLayout
+        android:id="@+id/layoutStep3"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⏱️" android:textSize="64sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Set Daily Screen Goal" android:textColor="@color/text_primary" android:textSize="26sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvGoalValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="60 minutes / day" android:textColor="@color/primary_accent" android:textSize="22sp" android:textStyle="bold" />
+        <SeekBar android:id="@+id/sbGoalMinutes" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:max="8" android:progress="4" android:progressTint="@color/primary_accent" />
+    </LinearLayout>
+
+    <!-- Step 4: Permissions -->
+    <LinearLayout
+        android:id="@+id/layoutStep4"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🛡️" android:textSize="64sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Grant Permissions" android:textColor="@color/text_primary" android:textSize="26sp" android:textStyle="bold" />
+        <Button android:id="@+id/btnGrantOverlay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:backgroundTint="@color/surface_card" android:text="1. Allow Display Over Apps" android:textColor="@color/text_primary" />
+        <Button android:id="@+id/btnGrantAccessibility" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:backgroundTint="@color/surface_card" android:text="2. Enable Accessibility Service" android:textColor="@color/text_primary" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnOnboardingNext"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="@color/primary_accent"
+        android:text="Continue →"
+        android:textColor="@color/bg_dark"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

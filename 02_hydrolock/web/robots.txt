@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://habitlock.app/hydrolock/sitemap.xml

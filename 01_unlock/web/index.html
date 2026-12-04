@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unlock — Scroll After You've Earned It | Habit-Lock App</title>
+    <meta name="description" content="Unlock locks your distracting social apps until you complete healthy movement or focus missions. 20 squats for 15 minutes of scrolling. Turn doomscrolling into daily strength.">
+    
+    <!-- OpenGraph & Twitter -->
+    <meta property="og:title" content="Unlock — Scroll After You've Earned It">
+    <meta property="og:description" content="Break your doomscrolling habit. Earn your screen time with on-device verified squats, steps, reading, and breathing.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://unlockapp.com/assets/og-cover.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Frosted Navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-lockup">
+                <div class="brand-icon">⚡</div>
+                <span class="brand-name">Unlock</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#missions" class="nav-link">Missions</a>
+                <a href="#calculator" class="nav-link">Savings Calculator</a>
+                <a href="#privacy" class="nav-link">Privacy</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#download" class="btn-primary-sm">Get App</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-pill">🔥 10 HABIT-LOCK SUITE — APP #01</div>
+                <h1 class="hero-title">Scroll after you've <span class="gradient-text">earned it.</span></h1>
+                <p class="hero-subtitle">
+                    The average person checks their phone 96 times a day and loses 3.5 hours to doomscrolling. Unlock puts an unyielding lock on Instagram, TikTok, and YouTube—and only opens when you complete a verified healthy movement mission.
+                </p>
+
+                <div class="hero-ctas">
+                    <a href="#download" class="btn-primary">Download for Android →</a>
+                    <a href="#simulator" class="btn-secondary">Try Interactive Mockup</a>
+                </div>
+
+                <div class="hero-metrics">
+                    <div class="metric-item">
+                        <span class="metric-val">100%</span>
+                        <span class="metric-lbl">On-Device AI</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-val">4.2 hrs</span>
+                        <span class="metric-lbl">Saved / Week Avg</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-val">0 video</span>
+                        <span class="metric-lbl">Recorded or Sent</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive iPhone Mockup -->
+            <div class="hero-mockup" id="simulator">
+                <div class="iphone-frame">
+                    <div class="iphone-notch"></div>
+                    <div class="iphone-screen">
+                        <div class="app-header">
+                            <span class="app-time">9:41</span>
+                            <span class="app-icons">📶 🔋</span>
+                        </div>
+
+                        <!-- App Internal UI -->
+                        <div class="phone-app-body">
+                            <div class="phone-top-bar">
+                                <span class="phone-logo">Unlock ⚡</span>
+                                <span class="phone-streak" id="phoneStreakDisplay">4d 🔥</span>
+                            </div>
+
+                            <div class="phone-wallet-card">
+                                <span class="phone-card-lbl">TIME WALLET BALANCE</span>
+                                <div class="phone-wallet-number">
+                                    <span id="phoneWalletMinutes">15</span>
+                                    <span class="phone-min-unit">MIN</span>
+                                </div>
+                                <div class="phone-progress-bg">
+                                    <div class="phone-progress-fill" id="phoneProgressFill" style="width: 25%;"></div>
+                                </div>
+                                <span class="phone-target-text">Daily Limit: 60 min</span>
+                            </div>
+
+                            <!-- Live Mission Simulator Buttons -->
+                            <div class="phone-missions-label">TAP TO COMPLETE MISSION:</div>
+                            <div class="phone-mission-buttons">
+                                <button class="phone-btn-mission" onclick="simulateMission('squats', 15)">
+                                    <span>🏋️ 20 Squats</span>
+                                    <span class="badge-earn">+15m</span>
+                                </button>
+                                <button class="phone-btn-mission" onclick="simulateMission('steps', 10)">
+                                    <span>🚶 500 Steps</span>
+                                    <span class="badge-earn">+10m</span>
+                                </button>
+                                <button class="phone-btn-mission" onclick="simulateMission('breathe', 5)">
+                                    <span>🧘 2-Min Breathe</span>
+                                    <span class="badge-earn">+5m</span>
+                                </button>
+                                <button class="phone-btn-mission" onclick="simulateMission('read', 10)">
+                                    <span>📖 5-Min Reading</span>
+                                    <span class="badge-earn">+10m</span>
+                                </button>
+                            </div>
+
+                            <div class="phone-live-notice" id="phoneNotice">
+                                Tap any mission above to test the time wallet!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">THE UNBREAKABLE LOOP</span>
+                <h2 class="section-title">How Unlock re-engineers your dopamine</h2>
+                <p class="section-sub">Instead of relying on fragile willpower, Unlock introduces deliberate, physical friction.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">01</div>
+                    <h3 class="step-title">Choose Distracting Apps</h3>
+                    <p class="step-desc">Pick your greatest time-sinks: Instagram, TikTok, YouTube, X, Reddit, or mobile games. Set your free daily allowance.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-num">02</div>
+                    <h3 class="step-title">The Unforgiving Shield</h3>
+                    <p class="step-desc">Whenever you instinctively tap a locked app, Unlock intercepts it with a full-screen shield. Your wallet is empty: you cannot enter.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-num">03</div>
+                    <h3 class="step-title">Complete Verified Mission</h3>
+                    <p class="step-desc">Do 20 squats in front of your front camera. ML Kit counts full hip-knee depth in real time. Or walk 500 steps. No cheating allowed.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-num">04</div>
+                    <h3 class="step-title">Scroll 100% Guilt-Free</h3>
+                    <p class="step-desc">15 minutes are credited to your Time Wallet. Apps unlock. When the timer hits 0, they immediately lock again. You stay in control.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Missions Deep Dive -->
+    <section class="section bg-surface" id="missions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">VERIFIED ON-DEVICE MISSIONS</span>
+                <h2 class="section-title">5 Ways to Earn Your Screen Time</h2>
+                <p class="section-sub">All verification is computed locally on your device with Google ML Kit & hardware sensors. Zero video recorded.</p>
+            </div>
+
+            <div class="missions-grid">
+                <div class="mission-card">
+                    <div class="mission-icon">🏋️</div>
+                    <div class="mission-header">
+                        <h3>20 Squats</h3>
+                        <span class="mission-badge">+15 Min Wallet</span>
+                    </div>
+                    <p>Computer Vision analyzes skeletal posture. Counts a rep only when hip drops below knee level and returns to standing.</p>
+                    <div class="mission-meta">Camera Pose AI · 60 seconds</div>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon">💪</div>
+                    <div class="mission-header">
+                        <h3>10 Push-ups</h3>
+                        <span class="mission-badge">+15 Min Wallet</span>
+                    </div>
+                    <p>Tracks elbow flexion angle to 90 degrees and requires straight plank alignment. Perfect for a quick upper-body burst.</p>
+                    <div class="mission-meta">Camera Pose AI · 45 seconds</div>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon">🚶</div>
+                    <div class="mission-header">
+                        <h3>500 Steps</h3>
+                        <span class="mission-badge">+10 Min Wallet</span>
+                    </div>
+                    <p>Pedometer step-counter requires you to get up from your desk and take a brisk 4-minute walk around your home or office.</p>
+                    <div class="mission-meta">Hardware Sensor · ~4 minutes</div>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon">📖</div>
+                    <div class="mission-header">
+                        <h3>5-Min Focused Reading</h3>
+                        <span class="mission-badge">+10 Min Wallet</span>
+                    </div>
+                    <p>Built-in high-signal reader with curated essays on neuroscience, focus, and psychology. Accelerometer checks stillness.</p>
+                    <div class="mission-meta">Curated Micro-Essays · 5 minutes</div>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon">🧘</div>
+                    <div class="mission-header">
+                        <h3>Guided Breathing</h3>
+                        <span class="mission-badge">+5 Min Wallet</span>
+                    </div>
+                    <p>2-minute 4-7-8 parasympathetic breath circle with haptic feedback to calm your nervous system and erase the scroll itch.</p>
+                    <div class="mission-meta">Haptic Pacer · 2 minutes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Savings Calculator -->
+    <section class="section" id="calculator">
+        <div class="container">
+            <div class="calculator-card">
+                <div class="calc-header">
+                    <span class="section-tag">DOOMSCROLL SAVINGS CALCULATOR</span>
+                    <h2>See how much life you reclaim</h2>
+                    <p>Calculate your annual hours saved and fitness gains by replacing mindless scrolling with Unlock missions.</p>
+                </div>
+
+                <div class="calc-body">
+                    <div class="calc-input-group">
+                        <label for="hoursSlider">Current daily social media screen time: <span id="hoursLabel" class="calc-highlight">3 hours / day</span></label>
+                        <input type="range" id="hoursSlider" min="1" max="8" value="3" step="0.5" class="calc-slider">
+                    </div>
+
+                    <div class="calc-results-grid">
+                        <div class="calc-result-box">
+                            <span class="calc-number" id="annualHoursSaved">547 hrs</span>
+                            <span class="calc-unit">Saved per year</span>
+                            <span class="calc-sub">Equivalent to 22 entire days reclaimed</span>
+                        </div>
+                        <div class="calc-result-box">
+                            <span class="calc-number" id="annualSquats">7,300</span>
+                            <span class="calc-unit">Squats completed</span>
+                            <span class="calc-sub">Significant lower-body hypertrophy</span>
+                        </div>
+                        <div class="calc-result-box">
+                            <span class="calc-number" id="annualBooks">27 books</span>
+                            <span class="calc-unit">Books you could read</span>
+                            <span class="calc-sub">With your reclaimed cognitive focus</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Section -->
+    <section class="section bg-surface" id="privacy">
+        <div class="container privacy-container">
+            <div class="privacy-badge">🔒 ZERO-CLOUD PRIVACY</div>
+            <h2>Your camera stays your business. Forever.</h2>
+            <p>
+                Unlike apps that stream video to remote cloud servers, Unlock runs Google ML Kit Pose Detection entirely within your phone's memory. No frame of video or photograph is ever saved, logged, or uploaded over the network.
+            </p>
+            <div class="privacy-points">
+                <div class="p-point">✓ On-device inference only</div>
+                <div class="p-point">✓ Works 100% offline with zero data connection</div>
+                <div class="p-point">✓ No telemetry of biometric vectors</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">SIMPLE PRICING</span>
+                <h2 class="section-title">Invest in your focus</h2>
+                <p class="section-sub">Start free with core missions. Upgrade to Pro for unlimited apps, custom schedules, and advanced analytics.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Free Plan -->
+                <div class="pricing-card">
+                    <h3 class="plan-name">Unlock Free</h3>
+                    <div class="plan-price">$0 <span>/ forever</span></div>
+                    <p class="plan-desc">Essential loop to conquer your primary addiction.</p>
+                    <ul class="plan-features">
+                        <li>✓ Up to 3 locked apps</li>
+                        <li>✓ 20 Squats &amp; Guided Breathing missions</li>
+                        <li>✓ Daily Time Wallet counter</li>
+                        <li>✓ Emergency unlock protocol</li>
+                    </ul>
+                    <a href="#download" class="btn-outline">Download Free</a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="pricing-card featured">
+                    <div class="featured-badge">MOST POPULAR</div>
+                    <h3 class="plan-name">Unlock Pro</h3>
+                    <div class="plan-price">$29.99 <span>/ year ($2.50/mo)</span></div>
+                    <p class="plan-desc">Includes 7-day free trial. Or $4.99/mo billed monthly.</p>
+                    <ul class="plan-features">
+                        <li>✓ <strong>Unlimited</strong> locked apps &amp; games</li>
+                        <li>✓ <strong>All 5 missions</strong> (Squats, Push-ups, Steps, Reading, Breath)</li>
+                        <li>✓ Custom focus schedules (e.g. lock 9 AM–11 PM only)</li>
+                        <li>✓ Advanced screen time analytics &amp; streak charts</li>
+                        <li>✓ Home screen lock widgets</li>
+                    </ul>
+                    <a href="#download" class="btn-primary">Start 7-Day Free Trial →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section bg-surface">
+        <div class="container faq-container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h4>What if I have an emergency and need an app immediately?</h4>
+                    <p>Unlock includes a built-in Emergency Unlock. You must wait 60 seconds and type "I choose to break my streak". It resets your daily streak to zero and unlocks your phone for 15 minutes. Limited to 2 per day.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Can I cheat the squat counter?</h4>
+                    <p>No. ML Kit calculates the relative geometric angle between your hip, knee, and ankle joints. If you merely bob your head or bend your neck, the counter will not advance. You must descend until your thighs are parallel to the floor.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Does the background service drain battery?</h4>
+                    <p>Unlock uses Android's native AccessibilityService and hardware step counters, which operate at near-zero CPU overhead when you are not actively using your phone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section class="download-section" id="download">
+        <div class="container text-center">
+            <h2>Ready to reclaim 500 hours of your life?</h2>
+            <p>Download Unlock now. Scroll after you've earned it.</p>
+            <div class="download-buttons">
+                <a href="#" class="btn-primary-lg">Download for Android (Google Play)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <span class="footer-brand">Unlock ⚡</span>
+                <p>© 2026 Habit-Lock Suite. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="mailto:support@habitlock.com">Contact Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
